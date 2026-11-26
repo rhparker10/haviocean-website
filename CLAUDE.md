@@ -1,0 +1,100 @@
+# Havi Ocean website: working guide (read this first)
+
+This is the living reference for building and updating Hallie's psychic medium website, **Havi Ocean**. Rochelle builds it with Claude. Any new chat that edits the site should read this first and follow it.
+
+## Where everything lives
+
+- **Live code (source of truth):** GitHub repo **`rhparker10/hallie-psychic`**, branch `main`.
+  - It's a plain static site: `index.html` plus `assets/fonts/` and `assets/img/`. There's no build step.
+  - GitHub Pages serves it from `main` / root.
+  - The site URL is `https://rhparker10.github.io/hallie-psychic/` until a custom domain is connected. After that it's the custom domain, and a `CNAME` file sits in the repo root.
+- **Design canvas (visual history):** https://claude.ai/artifact/7EVEfVj9HBbHWFQYG5JTJu
+  - This is a Claude Design canvas, file `project/DMSans.dc.html`, used to iterate on the look.
+  - Version 1 of the repo was generated from it on 2026-11-26.
+  - Going forward, the repo's `index.html` is the source of truth. Edit the repo directly, not the canvas, unless Rochelle asks to mock something up on the canvas first.
+- **Older repo:** `rhparker10/hallieparker-website` (private) is an earlier, separate site. Don't touch it unless asked.
+
+## How to update the website (workflow for a new chat)
+
+1. Attach the repo with the add_repo tool: owner `rhparker10`, repo `hallie-psychic`, access `push`. Then clone it.
+2. Edit `index.html` and/or the files in `assets/`. Keep the design rules below.
+3. **Check before pushing.** Render the page in headless Chromium (Playwright) at 1280px wide and look at the screenshot.
+   - Confirm there are no broken images and that both fonts load.
+   - Confirm the flip cards and testimonial arrows still work.
+   - Measure any spacing Rochelle asked for in pixels; don't eyeball it.
+4. Commit with a clear message and push to `main`. GitHub Pages redeploys in about 1–2 minutes.
+5. Tell Rochelle what changed in a few lines.
+6. Never send or post anything on Rochelle's behalf without her explicit OK. Pushing site updates she asked for is fine.
+
+## Page structure (top to bottom)
+
+1. **Header**
+   - Layout: a 3-column grid, `1fr auto 1fr`. Each nav group is centered in its side space.
+   - Left: OFFERINGS, ABOUT. Middle: "Havi Ocean" in Candy, 86px, rust, lightly distressed. Right: TESTIMONIALS, CONTACT. No arrows.
+   - Spacing: 104px of space above the lettering, and 104px from the bottom of the lettering to the top of the offering cards.
+2. **Offerings:** 6 square flip cards in a 3×2 grid.
+   - Each card is 397px, with the grid spaced evenly across the page.
+   - Card fronts: the image with a 0.36 dark overlay, and the name in DM Sans 800 uppercase, centered, in cream.
+   - Card backs: rust `#9E3B2A`, with the title in DM Sans 700, a description, and a price line.
+   - Order and images:
+     1. soular sessions: poppy
+     2. spiritual tutoring: O'Keeffe horse skull on blue, with the cloth extended to fill the square
+     3. yin moon + reiki healing: snake illustration
+     4. galactic akashic reading: spiral galaxy
+     5. past life regression: petroglyph
+     6. plant spirit reading: O'Keeffe tree roots
+   - Behavior: only one card is open at a time. Clicking anywhere outside a card, or scrolling the offerings out of view, flips it back.
+3. **Divider:** a pale green saguaro cactus, 170px tall. It links to https://sandspiel.club/ in a new tab.
+   - It sits centered between the offerings and About, with equal space above and below.
+4. **About:**
+   - "Hi, I'm Havi." on one line.
+   - Bio text, with the label "THERAPIST · MEDIUM · GUIDE".
+   - Right column: Havi's portrait, then the roses print (larger) and the full original Bukhara rug book photo (smaller, with the blue border and caption kept) side by side, shown uncropped at their true proportions.
+5. **Testimonials:** an endlessly looping horizontal carousel with ← → buttons.
+   - The boxes are 384px wide with 32px gaps, so the page opens showing exactly 3 full boxes, 32px from each edge and 32px apart.
+   - There are 60px between the heading and the boxes.
+   - The five quotes (Christine M., Lisa C., Khan, Renee, Alyssa) all say "Havi".
+6. **Contact:**
+   - Centered heading "Still have a question?" with "Send a note using the form below or to book." under it.
+   - 110px from the testimonial boxes to the heading, and 110px from the subtitle to the form.
+   - Below that, a half-and-half block: dandelion photo on the left (zoomed and shifted so there's little dark showing), flower-pattern background on the right.
+   - Form fields: Name, Email, Phone (optional), and "What would you like to explore?". The Submit button is rust.
+7. **Newsletter:** heading "Newsletter", a short blurb, an email field and a rust SUBSCRIBE button. There's extra space above and below it.
+8. **Footer:** footer nav and copyright on the left, the rust snake spiral (links back to the top) in the middle, the email and CONTACT on the right with Privacy policy · Terms. 92px of space below the spiral.
+
+## Design rules Rochelle has set (keep these)
+
+- **Colors:**
+  - Background cream `#F2EBDC`.
+  - Rust `#9E3B2A` for the header lettering, card backs, buttons and the spirals.
+  - All text is black `#111111`, except the header lettering (rust) and the cream text on the offering cards and buttons.
+- **Fonts:** use only the licensed files Rochelle uploaded, exactly as-is. Never convert, subset, re-encode or alter them.
+  - **Candy** (`assets/fonts/Candy.woff2`) is used ONLY for "Havi Ocean" in the header. It's an all-caps display font.
+    - Render it with `-webkit-font-smoothing: antialiased` and no extra letter spacing. Otherwise the thin gaps in letters like E fill in.
+  - **DM Sans** (`assets/fonts/DMSans-Variable.ttf` plus the italic) is used for everything else, including all headings.
+  - Satoshi was tried and dropped in favor of DM Sans.
+- **Images:**
+  - Use original colors. No filters, grading or noise.
+  - When a picture must fill a square, center the subject and extend the background so it looks natural to the edges. No visible seams or vertical lines, and no mirrored "ghost" copies.
+  - Method that worked for the horse skull: synthesize cloth from the painting's own skull-free cloth areas using large, soft patches, Poisson-blend it to match the painting's colors, and cross-fade into the painting along a wavy, soft edge.
+  - Don't crop the About photos.
+- **Wording:** the name on the site is **Havi** (not Hallie). The contact email stays `halliehavi@gmail.com` until Rochelle gives a new one.
+- **Spacing requests:** when Rochelle asks for "X% more/less space", measure the current gap in pixels and change it by exactly that amount.
+
+## Known gaps / next steps
+
+- **Forms:** the contact form and newsletter signup aren't connected yet. A service like Formspree or Mailchimp is needed. Ask Rochelle which she wants.
+- **Card backs:** most still show placeholder text ("A short explanation…", "[PRICE] · [LENGTH]"). Only soular sessions has real copy ($155 · 60 min · Zoom).
+- **Links:** the Privacy policy and Terms links point nowhere.
+- **Mobile:** the page is built at a fixed 1280px width and isn't optimized for phones yet. A mobile-friendly layout is the next big improvement.
+- **Email:** confirm whether the email should change from halliehavi@gmail.com.
+
+## Custom domain (when Rochelle buys one)
+
+1. Buy the domain (for example at Namecheap, Porkbun, GoDaddy or Squarespace Domains).
+2. In the registrar's DNS settings, add:
+   - Four **A** records for the root domain (`@`): 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153.
+   - A **CNAME** record for `www` pointing to `rhparker10.github.io`.
+3. In GitHub, open the repo → Settings → Pages → Custom domain. Enter the domain, Save, and then check **Enforce HTTPS** once it becomes available (can take up to 24h).
+   - This creates a `CNAME` file in the repo; keep it.
+4. After that, any push to `main` updates the live domain automatically.
