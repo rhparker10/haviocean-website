@@ -39,7 +39,7 @@ This is the living reference for building and updating Hallie's psychic medium w
    - Card backs: rust `#9E3B2A`, with the title in DM Sans 700, a description, and a price line.
    - Order and images:
      1. soular sessions: poppy
-     2. spiritual tutoring: O'Keeffe horse skull on blue, with the cloth extended to fill the square
+     2. spiritual tutoring: O'Keeffe horse skull, with the cloth extended to fill the square and all the cloth (not the skull) recolored to indigo #4B4A7C
      3. yin moon + reiki healing: snake illustration
      4. galactic akashic reading: spiral galaxy
      5. past life regression: petroglyph
