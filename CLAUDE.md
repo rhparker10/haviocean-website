@@ -57,7 +57,7 @@ This is the living reference for building and updating Hallie's psychic medium w
    - The five quotes (Christine M., Lisa C., Khan, Renee, Alyssa) all say "Havi".
 6. **Contact:**
    - A single centered line, "Send a note to book or say hi.", in regular-weight DM Sans at 22px. There is no heading; "Still have a question?" was removed.
-   - Spacing: 110px from the testimonial boxes down to that line, and 56px from the line to the form.
+   - Spacing: 110px from the testimonial boxes down to that line, and 36px from the line to the form.
    - Below that, a half-and-half block: dandelion photo on the left (zoomed and shifted so there's little dark showing), flower-pattern background on the right.
    - Form fields: Name, Email, Phone (optional), and "What would you like to explore?". The Submit button is rust.
 7. **Second flower divider:** the same morning glory, 96px tall, centered between the contact block and the email list. It has 90px above it and 90px below it to the heading, and no link.
