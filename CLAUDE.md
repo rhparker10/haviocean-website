@@ -41,7 +41,7 @@ This is the living reference for building and updating Hallie's psychic medium w
      1. soular sessions: poppy
      2. spiritual tutoring: O'Keeffe horse skull, with the cloth extended to fill the square and all the cloth (not the skull) recolored to indigo #4B4A7C
      3. yin moon + reiki healing: snake illustration
-     4. galactic akashic reading: spiral galaxy, with its black space tinted part-way toward indigo #4B4A7C (stars and arms unchanged)
+     4. galactic akashic reading: spiral galaxy, original colors (an indigo tint was tried and reverted)
      5. past life regression: petroglyph
      6. plant spirit reading: O'Keeffe tree roots
    - Behavior: only one card is open at a time. Clicking anywhere outside a card, or scrolling the offerings out of view, flips it back.
