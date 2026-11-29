@@ -45,7 +45,7 @@ This is the living reference for building and updating Hallie's psychic medium w
      5. past life regression: petroglyph
      6. plant spirit reading: O'Keeffe tree roots
    - Behavior: only one card is open at a time. Clicking anywhere outside a card, or scrolling the offerings out of view, flips it back.
-3. **Divider:** a violet morning glory flower (`assets/img/divider-flower.png`), 96px tall. It replaced the pale green cactus, and it links to https://sandspiel.club/ in a new tab.
+3. **Divider:** a violet morning glory flower (`assets/img/divider-flower.png`), 72px tall (same size as the flower row). It replaced the pale green cactus, and it links to https://sandspiel.club/ in a new tab.
    - It sits centered between the offerings and About, with equal space above and below.
 4. **About:**
    - "Hi, I'm Havi." on one line.
