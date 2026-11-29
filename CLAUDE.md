@@ -60,7 +60,7 @@ This is the living reference for building and updating Hallie's psychic medium w
    - Spacing: 110px from the testimonial boxes down to that line, and 56px from the line to the form.
    - Below that, a half-and-half block: dandelion photo on the left (zoomed and shifted so there's little dark showing), flower-pattern background on the right.
    - Form fields: Name, Email, Phone (optional), and "What would you like to explore?". The Submit button is rust.
-7. **Newsletter:** heading "Join the email list", a short blurb, an email field and a rust SUBSCRIBE button. There's extra space above and below it.
+7. **Newsletter:** heading "join the email list" (all lowercase), a short blurb, an email field and a rust SUBSCRIBE button. There's extra space above and below it.
 8. **Footer:** footer nav and copyright on the left, the rust snake spiral (links back to the top) in the middle, the email (OCEANHAVI@GMAIL.COM) and CONTACT on the right with Privacy policy · Terms. 92px of space below the spiral.
 
 ## Design rules Rochelle has set (keep these)
