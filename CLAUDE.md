@@ -31,7 +31,7 @@ This is the living reference for building and updating Hallie's psychic medium w
 1. **Header**
    - Layout: a 3-column grid, `1fr auto 1fr`. Each nav group is centered in its side space.
    - Left: OFFERINGS, ABOUT. Middle: "Havi Ocean" in Candy, 86px, rust, lightly distressed. Right: TESTIMONIALS, CONTACT. No arrows.
-   - The final letter of "Havi Ocean" is NOT the font's N. It's Rochelle's custom n shape, `assets/img/logo-n.png`, inline after "Havi Ocea". It's sized to match the H exactly (0.7101em wide × 0.7148em tall) and sits on the baseline.
+   - The final letter of "Havi Ocean" is NOT the font's N. It's Rochelle's custom n shape, `assets/img/logo-n.png`, inline after "Havi Ocea". It's exactly as wide as the H (0.7101em), keeps its own proportions (never squeezed or stretched), and sits on the baseline, so it's shorter than the other letters.
    - Spacing: 104px of space above the lettering, and 104px from the bottom of the lettering to the top of the offering cards.
 2. **Offerings:** 6 square flip cards in a 3×2 grid.
    - Each card is 397px, with the grid spaced evenly across the page.
