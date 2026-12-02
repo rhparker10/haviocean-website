@@ -38,7 +38,7 @@ This is the living reference for building and updating Hallie's psychic medium w
    - Card fronts: the image with a 0.36 dark overlay, and the name in DM Sans 800 uppercase, centered, in cream.
    - Card backs: rust `#9E3B2A`, with the title in DM Sans 700, a description, and a price line.
    - Order and images:
-     1. soular sessions: poppy
+     1. soular session: poppy
      2. spiritual tutoring: O'Keeffe horse skull, with the cloth extended to fill the square and all the cloth (not the skull) recolored to indigo #4B4A7C
      3. yin moon + reiki healing: snake illustration
      4. galactic akashic reading: spiral galaxy, original colors (an indigo tint was tried and reverted)
@@ -87,7 +87,7 @@ This is the living reference for building and updating Hallie's psychic medium w
 ## Known gaps / next steps
 
 - **Forms:** the contact form and newsletter signup aren't connected yet. A service like Formspree or Mailchimp is needed. Ask Rochelle which she wants.
-- **Card backs:** most still show placeholder text ("A short explanation…", "[PRICE] · [LENGTH]"). Only soular sessions has real copy: Rochelle's description and "$181 · 60 MIN · VIDEO".
+- **Card backs:** most still show placeholder text ("A short explanation…", "[PRICE] · [LENGTH]"). Only soular session has real copy: Rochelle's description and "$181 · 60 MIN · VIDEO".
 - **Mobile:** the page is built at a fixed 1280px width and isn't optimized for phones yet. A mobile-friendly layout is the next big improvement.
 
 ## Custom domain (when Rochelle buys one)
