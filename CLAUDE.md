@@ -50,7 +50,7 @@ This is the living reference for building and updating Hallie's psychic medium w
 4. **About:**
    - "Hi, I'm Havi." on one line.
    - Bio text, with the label "THERAPIST · MEDIUM · GUIDE".
-   - Right column: Havi's portrait, then the roses print (larger) and the full original Bukhara rug book photo (smaller, with the blue border and caption kept) side by side, shown uncropped at their true proportions.
+   - Right column: Havi's portrait, then the roses print (larger; Rochelle's own recolored version) and the full original Bukhara rug book photo (smaller, with the blue border and caption kept) side by side, shown uncropped at their true proportions.
 5. **Testimonials:** an endlessly looping horizontal carousel with ← → buttons.
    - The boxes are 384px wide with 32px gaps, so the page opens showing exactly 3 full boxes, 32px from each edge and 32px apart.
    - There are 60px between the heading and the boxes.
