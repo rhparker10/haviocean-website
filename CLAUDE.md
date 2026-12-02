@@ -49,7 +49,7 @@ This is the living reference for building and updating Hallie's psychic medium w
    - It sits centered between the offerings and About, with equal space above and below.
 4. **About:**
    - "Hi, I'm Havi." on one line.
-   - Bio: three paragraphs Rochelle wrote (psychic medium + interdimensionality; psychotherapist day job; training with Arthur Findlay College, Eileen Davies, Andrej Djordjevitch, Michael Mayo, Dr. Brian Weiss). Use her wording exactly.
+   - Bio: three paragraphs Rochelle wrote (psychic medium "enamored with" interdimensionality; psychotherapist day job; training with Arthur Findlay College, Eileen Davies, Andrej Djordjevitch, Michael Mayo, Dr. Brian Weiss). Use her wording exactly.
    - The label "(PSYCHIC MEDIUM · PSYCHOTHERAPIST · FOLK HERBALIST)" on one line, 12px with 0.06em letter spacing, at the start of its column (no extra shift) so it fits before the photo, raised 80px (position: relative; top: -80px) so it sits well above the heading line. The bio's first paragraph has a 92px top margin.
    - Right column: Havi's portrait (square headshot in glasses and a pale collared shirt, in front of a violet painted flower; fills the 520px-tall box with object-fit: cover, centered 50% 50%, never stretched), then the roses print (larger; Rochelle's own recolored version) and a book photo of an embroidered paisley shawl (smaller, 163px wide; replaced the Bukhara rug) side by side, shown uncropped at their true proportions.
 5. **Testimonials:** an endlessly looping horizontal carousel with ← → buttons.
