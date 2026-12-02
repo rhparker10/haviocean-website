@@ -87,7 +87,7 @@ This is the living reference for building and updating Hallie's psychic medium w
 ## Known gaps / next steps
 
 - **Forms:** the contact form and newsletter signup aren't connected yet. A service like Formspree or Mailchimp is needed. Ask Rochelle which she wants.
-- **Card backs:** most still show placeholder text ("A short explanation…", "[PRICE] · [LENGTH]"). Only soular sessions has real copy ($155 · 60 min · Zoom).
+- **Card backs:** most still show placeholder text ("A short explanation…", "[PRICE] · [LENGTH]"). Only soular sessions has real copy: Rochelle's description and "$181 · 60 MIN · VIDEO".
 - **Mobile:** the page is built at a fixed 1280px width and isn't optimized for phones yet. A mobile-friendly layout is the next big improvement.
 
 ## Custom domain (when Rochelle buys one)
