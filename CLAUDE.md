@@ -59,10 +59,10 @@ This is the living reference for building and updating Hallie's psychic medium w
 6. **Contact:**
    - A single centered line, "Send a note to book or say hi.", in regular-weight DM Sans at 22px. There is no heading; "Still have a question?" was removed.
    - Spacing: 110px from the testimonial boxes down to that line, and 20px from the line to the form.
-   - Below that, a half-and-half block: dandelion photo on the left (zoomed and shifted so there's little dark showing), flower-pattern background on the right.
+   - Below that, a half-and-half block at 75% size (960px wide × 570px tall, centered; form fields scaled to match: 48px-tall inputs, 15px text): dandelion photo on the left (zoomed and shifted so there's little dark showing), flower-pattern background on the right.
    - Form fields: Name, Email, Phone (optional), and "What would you like to explore?". The Submit button is rust.
 7. **Flower row divider:** three of the same morning glory, each 72px tall, in a row 84px apart, centered between the contact block and the email list. It has 90px above it and 90px below it to the heading, and no link.
-8. **Newsletter:** heading "join the email list" (all lowercase), top-aligned with the EMAIL ADDRESS label, a short blurb, an email field and a rust SUBSCRIBE button. There's extra space above and below it.
+8. **Newsletter:** heading "join the email list" (all lowercase), top-aligned with the EMAIL ADDRESS label, a short blurb, an email field and a rust SUBSCRIBE button. The gap from the bottom of this section to the top of the snake spiral is 90px, the same as the gap from the flower row to the heading.
 9. **Footer:** footer nav with "© 2026 Havi Ocean. · Sessions virtually, wherever you are" under it on the left (no "All rights reserved"; the virtual line was removed and then added back at Rochelle's request), the rust snake spiral (links back to the top) in the middle, and the email (OCEANHAVI@GMAIL.COM) and CONTACT on the right. There are no Privacy policy or Terms links. 60px of space below the spiral.
 
 ## Design rules Rochelle has set (keep these)
