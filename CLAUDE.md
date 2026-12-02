@@ -87,7 +87,7 @@ This is the living reference for building and updating Hallie's psychic medium w
 ## Known gaps / next steps
 
 - **Forms:** the contact form and newsletter signup aren't connected yet. A service like Formspree or Mailchimp is needed. Ask Rochelle which she wants.
-- **Card backs:** most still show placeholder text ("A short explanation…", "[PRICE] · [LENGTH]"). Real copy so far: soular session ("$222 · 60 MIN") and spiritual tutoring ("$150 · 60 MIN") in Rochelle's words, yin moon + reiki healing (Claude-drafted option Rochelle picked; "$150 · 60 MIN"), and galactic akashic reading (Rochelle's text, trimmed to 52 words to fit at 17px; "$222 · 60 MIN"). Past life regression and plant spirit reading are still placeholders. Do not copy other practitioners' descriptions; reword ideas in Rochelle's voice.
+- **Card backs:** most still show placeholder text ("A short explanation…", "[PRICE] · [LENGTH]"). Real copy so far: soular session ("$222 · 60 MIN") and spiritual tutoring ("$150 · 60 MIN") in Rochelle's words, yin moon + reiki healing (Claude-drafted option Rochelle picked; "$150 · 60 MIN"), and galactic akashic reading (Rochelle's text, trimmed to 52 words to fit at 17px; "$222 · 60 MIN"). Past life regression has a combined Claude draft Rochelle picked ("$222 · 90 MIN", based on Dr. Brian Weiss's work). Plant spirit reading is still a placeholder. Do not copy other practitioners' descriptions; reword ideas in Rochelle's voice.
 - **Mobile:** the page is built at a fixed 1280px width and isn't optimized for phones yet. A mobile-friendly layout is the next big improvement.
 
 ## Custom domain (when Rochelle buys one)
