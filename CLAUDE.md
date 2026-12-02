@@ -63,7 +63,7 @@ This is the living reference for building and updating Hallie's psychic medium w
    - Form fields: Name, Email, Phone (optional), and "What would you like to explore?". The Submit button is rust.
 7. **Flower row divider:** three of the same morning glory, each 72px tall, in a row 84px apart, centered between the contact block and the email list. It has 90px above it and 90px below it to the heading, and no link.
 8. **Newsletter:** heading "join the email list" (all lowercase), top-aligned with the EMAIL ADDRESS label, a short blurb, an email field and a rust SUBSCRIBE button. There's extra space above and below it.
-9. **Footer:** footer nav with "© 2026 Havi Ocean." under it on the left (no "All rights reserved", no "Sessions virtually…"), the rust snake spiral (links back to the top) in the middle, and the email (OCEANHAVI@GMAIL.COM) and CONTACT on the right. There are no Privacy policy or Terms links. 92px of space below the spiral.
+9. **Footer:** footer nav with "© 2026 Havi Ocean." under it on the left (no "All rights reserved", no "Sessions virtually…"), the rust snake spiral (links back to the top) in the middle, and the email (OCEANHAVI@GMAIL.COM) and CONTACT on the right. There are no Privacy policy or Terms links. 60px of space below the spiral.
 
 ## Design rules Rochelle has set (keep these)
 
