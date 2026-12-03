@@ -22,7 +22,7 @@ The one-page website for **Havi Ocean**, a psychic medium practice. It's a plain
   - Candy appears only on the header "Havi Ocean", with a light distressed mask (`distress-mask.png`).
   - All other text is DM Sans.
 - **Images:** offering pictures keep their original colors, with no filters. Where a picture had to be widened to fill a square, the background was extended so it looks natural to the edges.
-- **Layout:** the page is designed at 1280px wide.
+- **Layout:** the laptop design is 1280px wide, and the page adapts to tablets and phones below that.
 
 ## Updating the site
 

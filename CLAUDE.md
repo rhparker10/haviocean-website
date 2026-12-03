@@ -18,7 +18,7 @@ This is the living reference for building and updating Hallie's psychic medium w
 
 1. Attach the repo with the add_repo tool: owner `rhparker10`, repo `haviocean-website`, access `push`. Then clone it.
 2. Edit `index.html` and/or the files in `assets/`. Keep the design rules below.
-3. **Check before pushing.** Render the page in headless Chromium (Playwright) at 1280px wide and look at the screenshot.
+3. **Check before pushing.** Serve the folder over a local web server (the distress mask fails over file://), render it in headless Chromium (Playwright) at 1280px and at tablet and phone widths, and look at the screenshots.
    - Confirm there are no broken images and that both fonts load.
    - Confirm the flip cards and testimonial arrows still work.
    - Measure any spacing Rochelle asked for in pixels; don't eyeball it.
@@ -62,7 +62,7 @@ This is the living reference for building and updating Hallie's psychic medium w
    - Below that, a half-and-half block at 75% size (960px wide × 570px tall, centered; form fields scaled to match: 48px-tall inputs, 15px text): dandelion photo on the left (zoomed and shifted so there's little dark showing), flower-pattern background on the right.
    - Form fields: Name, Email, Phone (optional), and "What would you like to explore?". The Submit button is rust.
 7. **Flower row divider:** three of the same morning glory, each 72px tall, in a row 84px apart, centered between the contact block and the email list. It has 90px above it and 90px below it to the heading, and no link.
-8. **Newsletter:** heading "join the email list" (all lowercase), top-aligned with the EMAIL ADDRESS label, a short blurb, an email field and a rust SUBSCRIBE button. The gap from the bottom of this section to the top of the snake spiral is 90px, the same as the gap from the flower row to the heading.
+8. **Newsletter:** heading "join the email list" (all lowercase), top-aligned with the EMAIL ADDRESS label, a short blurb, an email field and a rust SUBSCRIBE button. After a successful signup the whole form is replaced by "Thank you! You are on the list." (22px); errors show under the form. The gap from the bottom of this section to the top of the snake spiral is 90px, the same as the gap from the flower row to the heading.
 9. **Footer:** footer nav with "© 2026 Havi Ocean. · Sessions virtually, wherever you are" under it on the left (no "All rights reserved"; the virtual line was removed and then added back at Rochelle's request), the rust snake spiral (links back to the top) in the middle, and the email (OCEANHAVI@GMAIL.COM) and CONTACT on the right. There are no Privacy policy or Terms links. 60px of space below the spiral.
 
 ## Design rules Rochelle has set (keep these)
@@ -90,7 +90,7 @@ This is the living reference for building and updating Hallie's psychic medium w
 - **Newsletter signup:** the form posts to a Cloudflare Worker, `haviocean-signup` (https://haviocean-signup.rhparker10.workers.dev, Cloudflare account rhparker10@gmail.com). The Worker creates the subscriber in Kit and adds them to the Kit form. Kit account: oceanhavi@gmail.com. The Worker needs two settings in Cloudflare: `KIT_API_KEY` (secret) and `KIT_FORM_ID` (text). The Worker code lives in Cloudflare, not in this repo. Allowed origins: haviocean.com and www.haviocean.com.
 - **Source of truth:** `index.html` in this repo. Do not regenerate it from the design canvas; the canvas is out of date for the form and footer.
 - **Card backs:** all six cards now have real copy. Lengths go only in the price line, never in the description; descriptions stay at 17px (trim the words rather than shrink the type); avoid repeating words across cards. Copy: soular session ("$222 · 60 MIN") and spiritual tutoring ("$150 · 60 MIN") in Rochelle's words, yin moon + reiki healing (Claude-drafted option Rochelle picked; "$150 · 60 MIN"), and galactic akashic reading (Rochelle's text, trimmed to 52 words to fit at 17px; "$222 · 60 MIN"). Past life regression has a Claude draft Rochelle picked ("$222 · 90 MIN", based on Dr. Brian Weiss's work). Plant spirit reading ("$166 · 40 MIN") mixes Rochelle's notes with a Claude draft she picked: "Meet your plant allies and receive messages from Earth spirits. With the help of plant spirits and guides, we’ll discover which plants are wanting to work with you. We’ll listen to them as teachers and healers, and learn how to work with their medicine." Do not copy other practitioners' descriptions; reword ideas in Rochelle's voice.
-- **Mobile:** the page is built at a fixed 1280px width and isn't optimized for phones yet. A mobile-friendly layout is the next big improvement.
+- **Responsive layout:** at 1280px and wider the laptop design is unchanged. Smaller screens are handled by the "Responsive layout" style block at the end of `<head>` (breakpoints 1279, 1099, 899, 699 and 359px). Check at 1280, 1024, 820, 390 and 320px before pushing.
 
 ## Custom domain (when Rochelle buys one)
 
