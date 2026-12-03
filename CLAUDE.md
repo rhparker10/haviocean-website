@@ -4,19 +4,19 @@ This is the living reference for building and updating Hallie's psychic medium w
 
 ## Where everything lives
 
-- **Live code (source of truth):** GitHub repo **`rhparker10/hallie-psychic`**, branch `main`.
+- **Live code (source of truth):** GitHub repo **`rhparker10/haviocean-website`**, branch `main`.
   - It's a plain static site: `index.html` plus `assets/fonts/` and `assets/img/`. There's no build step.
   - GitHub Pages serves it from `main` / root.
-  - The site URL is `https://rhparker10.github.io/hallie-psychic/` until a custom domain is connected. After that it's the custom domain, and a `CNAME` file sits in the repo root.
+  - The live domain is **https://haviocean.com** (GoDaddy DNS points to GitHub Pages; the `CNAME` file in the repo root sets it). The GitHub default URL is `https://rhparker10.github.io/haviocean-website/`.
 - **Design canvas (visual history):** https://claude.ai/artifact/7EVEfVj9HBbHWFQYG5JTJu
   - This is a Claude Design canvas, file `project/DMSans.dc.html`, used to iterate on the look.
-  - Version 1 of the repo was generated from it on 2026-11-26.
+  - Version 1 of the repo was generated from it on 2026-11-26. The first live version was pushed and tagged `v1` on 2026-12-02.
   - Going forward, the repo's `index.html` is the source of truth. Edit the repo directly, not the canvas, unless Rochelle asks to mock something up on the canvas first.
 - **Older repo:** `rhparker10/hallieparker-website` (private) is an earlier, separate site. Don't touch it unless asked.
 
 ## How to update the website (workflow for a new chat)
 
-1. Attach the repo with the add_repo tool: owner `rhparker10`, repo `hallie-psychic`, access `push`. Then clone it.
+1. Attach the repo with the add_repo tool: owner `rhparker10`, repo `haviocean-website`, access `push`. Then clone it.
 2. Edit `index.html` and/or the files in `assets/`. Keep the design rules below.
 3. **Check before pushing.** Render the page in headless Chromium (Playwright) at 1280px wide and look at the screenshot.
    - Confirm there are no broken images and that both fonts load.
