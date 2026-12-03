@@ -86,7 +86,9 @@ This is the living reference for building and updating Hallie's psychic medium w
 
 ## Known gaps / next steps
 
-- **Forms:** the contact form and newsletter signup aren't connected yet. A service like Formspree or Mailchimp is needed. Ask Rochelle which she wants.
+- **Contact form:** connected to Formspree (endpoint `formspree.io/f/mppdvggz`, plain HTML POST, redirects back to `haviocean.com/#contact`). The Formspree account is under therapisthallie@gmail.com, so check with Hallie before changing anything in that account. Submissions must reach oceanhavi@gmail.com.
+- **Newsletter signup:** not connected yet. Rochelle is choosing between Kit (free up to 10,000 subscribers; a custom-styled form needs a small relay to Kit's API) and other free options. Ask before setting it up.
+- **Source of truth:** `index.html` in this repo. Do not regenerate it from the design canvas; the canvas is out of date for the form and footer.
 - **Card backs:** all six cards now have real copy. Lengths go only in the price line, never in the description; descriptions stay at 17px (trim the words rather than shrink the type); avoid repeating words across cards. Copy: soular session ("$222 · 60 MIN") and spiritual tutoring ("$150 · 60 MIN") in Rochelle's words, yin moon + reiki healing (Claude-drafted option Rochelle picked; "$150 · 60 MIN"), and galactic akashic reading (Rochelle's text, trimmed to 52 words to fit at 17px; "$222 · 60 MIN"). Past life regression has a Claude draft Rochelle picked ("$222 · 90 MIN", based on Dr. Brian Weiss's work). Plant spirit reading ("$166 · 40 MIN") mixes Rochelle's notes with a Claude draft she picked: "Meet your plant allies and receive messages from Earth spirits. With the help of plant spirits and guides, we’ll discover which plants are wanting to work with you. We’ll listen to them as teachers and healers, and learn how to work with their medicine." Do not copy other practitioners' descriptions; reword ideas in Rochelle's voice.
 - **Mobile:** the page is built at a fixed 1280px width and isn't optimized for phones yet. A mobile-friendly layout is the next big improvement.
 
