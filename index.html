@@ -213,7 +213,8 @@ a{color:#111111}a:hover{color:#9E3B2A}
       <h2 style="margin: 0 0 10px; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 44px; line-height: 1;">join the email list</h2>
       <p style="margin: 0; font-size: 16px; line-height: 1.6;">Occasional emails with new offerings, gatherings, and reflections to support your inner work. Unsubscribe anytime.</p>
     </div>
-    <form style="display: flex; gap: 10px; align-items: flex-end;"><label style="flex: 1; display: flex; flex-direction: column; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: 0.18em;">EMAIL ADDRESS<input type="email" style="height: 50px; border: 1px solid #44442A; background: transparent; padding: 0 14px; font-size: 15px;"></label><button type="button" style="height: 52px; padding: 0 26px; border-radius: 999px; border: 0; background: #9E3B2A; color: #F2EBDC; font-weight: 800; letter-spacing: 0.14em;">SUBSCRIBE</button></form>
+    <form id="newsletter" style="display: flex; gap: 10px; align-items: flex-end;"><label style="flex: 1; display: flex; flex-direction: column; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: 0.18em;">EMAIL ADDRESS<input type="email" name="email" required style="height: 50px; border: 1px solid #44442A; background: transparent; padding: 0 14px; font-size: 15px;"></label><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;"><button type="submit" style="height: 52px; padding: 0 26px; border-radius: 999px; border: 0; background: #9E3B2A; color: #F2EBDC; font-weight: 800; letter-spacing: 0.14em;">SUBSCRIBE</button></form>
+    <p id="newsletter-msg" role="status" aria-live="polite" style="margin: 12px 0 0; font-size: 14px; font-family: 'DM Sans', sans-serif; color: #111111;"></p>
   </section>
 
   <!-- FOOTER -->
@@ -263,6 +264,27 @@ a{color:#111111}a:hover{color:#9E3B2A}
     document.getElementById('t-prev').addEventListener('click', function () { sc.scrollBy({ left: -STEP, behavior: 'smooth' }); });
     document.getElementById('t-next').addEventListener('click', function () { sc.scrollBy({ left: STEP, behavior: 'smooth' }); });
   }
+})();
+</script>
+<script>
+(function () {
+  var f = document.getElementById('newsletter');
+  if (!f) return;
+  var msg = document.getElementById('newsletter-msg');
+  var btn = f.querySelector('button');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    btn.disabled = true;
+    msg.textContent = '';
+    fetch('https://haviocean-signup.rhparker10.workers.dev', { method: 'POST', body: new FormData(f) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j.ok) { msg.textContent = 'Thank you! You are on the list.'; f.reset(); }
+        else { msg.textContent = 'Sorry, something went wrong. Please try again.'; }
+      })
+      .catch(function () { msg.textContent = 'Sorry, something went wrong. Please try again.'; })
+      .then(function () { btn.disabled = false; });
+  });
 })();
 </script>
 </body>
